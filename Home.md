@@ -6,3 +6,11 @@ I started defining a simple and traditional model, could it be wrong, but this i
 
 
 ![Simple structure](https://github.com/cafaray/mortage-sample/blob/master/mortage-sample.png)
+
+Under this basic structure we can find three highly common essential components to get start
+
+- Identification
+- Authorization
+- API Gateway
+
+Because I'm really google fan, I'm gonna use APIGEE as API Gateway. May I can solve this first components in one place.
